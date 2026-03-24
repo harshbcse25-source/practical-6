@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Scholarship / Seminar Registration Form</title>
+</head>
+<body>
+
+<h2>Scholarship / Seminar Registration Form</h2>
+
+<form>
+
+<!-- Personal Information -->
+<fieldset>
+    <legend>Personal Information</legend>
+
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone"><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age"><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other
+</fieldset>
+
+<br>
+
+<!-- Education Details -->
+<fieldset>
+    <legend>Education Details</legend>
+
+    <label>Qualification:</label><br>
+    <input type="text" name="qualification"><br><br>
+
+    <label>University / College:</label><br>
+    <input type="text" name="college"><br><br>
+
+</fieldset>
+
+<br>
+
+<!-- Seminar Selection -->
+<fieldset>
+    <legend>Seminar Selection</legend>
+
+    <label>Select Seminar Topic:</label><br>
+    <select name="seminar">
+        <option value="">--Select Topic--</option>
+        <option value="ai">Artificial Intelligence</option>
+        <option value="web">Web Development</option>
+        <option value="data">Data Science</option>
+        <option value="cyber">Cyber Security</option>
+    </select>
+
+    <br><br>
+
+    <label>Areas of Interest:</label><br>
+    <input type="checkbox" name="interest" value="research"> Research<br>
+    <input type="checkbox" name="interest" value="workshop"> Workshops<br>
+    <input type="checkbox" name="interest" value="networking"> Networking<br>
+    <input type="checkbox" name="interest" value="internship"> Internship Opportunities<br>
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html><!DOCTYPE html>
+<html>
+<head>
+    <title>Scholarship / Seminar Registration Form</title>
+</head>
+<body>
+
+<h2>Scholarship / Seminar Registration Form</h2>
+
+<form>
+
+<!-- Personal Information -->
+<fieldset>
+    <legend>Personal Information</legend>
+
+    <label>Full Name:</label><br>
+    <input type="text" name="fullname" required><br><br>
+
+    <label>Email:</label><br>
+    <input type="email" name="email"><br><br>
+
+    <label>Phone Number:</label><br>
+    <input type="tel" name="phone"><br><br>
+
+    <label>Age:</label><br>
+    <input type="number" name="age"><br><br>
+
+    <label>Gender:</label><br>
+    <input type="radio" name="gender" value="male"> Male
+    <input type="radio" name="gender" value="female"> Female
+    <input type="radio" name="gender" value="other"> Other
+</fieldset>
+
+<br>
+
+<!-- Education Details -->
+<fieldset>
+    <legend>Education Details</legend>
+
+    <label>Qualification:</label><br>
+    <input type="text" name="qualification"><br><br>
+
+    <label>University / College:</label><br>
+    <input type="text" name="college"><br><br>
+
+</fieldset>
+
+<br>
+
+<!-- Seminar Selection -->
+<fieldset>
+    <legend>Seminar Selection</legend>
+
+    <label>Select Seminar Topic:</label><br>
+    <select name="seminar">
+        <option value="">--Select Topic--</option>
+        <option value="ai">Artificial Intelligence</option>
+        <option value="web">Web Development</option>
+        <option value="data">Data Science</option>
+        <option value="cyber">Cyber Security</option>
+    </select>
+
+    <br><br>
+
+    <label>Areas of Interest:</label><br>
+    <input type="checkbox" name="interest" value="research"> Research<br>
+    <input type="checkbox" name="interest" value="workshop"> Workshops<br>
+    <input type="checkbox" name="interest" value="networking"> Networking<br>
+    <input type="checkbox" name="interest" value="internship"> Internship Opportunities<br>
+
+</fieldset>
+
+<br>
+
+<input type="submit" value="Register">
+<input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
